@@ -1,31 +1,27 @@
 # Lawrence Dizon
 
-**Software Engineer & AI Systems Builder**
+**Software Developer**
 
 <img src="./assets/engineering-flow.svg?v=2" width="100%" alt="LD Engineering Network" />
 
-Building systems where software engineering meets intelligent automation.
+Building modern applications and practical solutions through code.
 
 [Portfolio ↗](https://lawrence-dizon.vercel.app/)
 
 ---
 
-### 01 / Current Focus
+### 01 / About Me
 
-**BOSS — AI Engineering System** · *In development*
-
-Multi-agent orchestration and automated software engineering at **BossLabs AI**.
-
-`AI Agents` · `Orchestration` · `Automation`
+Software developer focused on building web applications, improving systems, and exploring new technologies.
 
 ### 02 / Technologies
 
-**Engineering**  
-TypeScript · Next.js · React · Node.js · Python
+**Frontend**  
+TypeScript · Next.js · React
 
-**Infrastructure & AI**  
-PostgreSQL · Supabase · Vercel · Claude · Codex
+**Backend & Tools**  
+Node.js · Python · PostgreSQL · Supabase · Vercel
 
 ---
 
-<sub>Design. Engineer. Ship.</sub>
+*Build. Learn. Improve.*
