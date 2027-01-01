@@ -38,7 +38,7 @@
 <h3>What I build</h3>
 <p>Applications, developer tools, and systems that simplify everyday work.</p>
 <br><br><br><br>
-<p><a href="https://lawrence-dizon.vercel.app/">View&nbsp;portfolio&nbsp;↗</a> &nbsp; <a href="https://github.com/Lawrence1719?tab=repositories">All&nbsp;repositories&nbsp;↗</a></p>
+<p><a href="https://lawrence-dizon.vercel.app/"><code>~/portfolio&nbsp;↗</code></a> &nbsp; <a href="https://github.com/Lawrence1719?tab=repositories"><code>~/repositories</code></a></p>
 </div>
 <div><picture>
   <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="./assets/roots-mobile-still.svg">
