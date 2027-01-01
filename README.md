@@ -2,26 +2,14 @@
 
 **Software Developer**
 
-<img src="./assets/engineering-flow.svg?v=2" width="100%" alt="LD Engineering Network" />
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/after-hours-still.svg"><img src="./assets/after-hours.svg" width="100%" alt="After Hours — a lakeside coding cabin under a twilight sky" /></picture>
 
-Building modern applications and practical solutions through code.
+<p>I build apps and developer tools, with a soft spot for software that works offline or runs on your own server.</p>
 
-[Portfolio ↗](https://lawrence-dizon.vercel.app/)
+<h3>Languages &amp; tools</h3>
 
----
-
-### 01 / About Me
-
-Software developer focused on building web applications, improving systems, and exploring new technologies.
-
-### 02 / Technologies
-
-**Frontend**  
-TypeScript · Next.js · React
-
-**Backend & Tools**  
-Node.js · Python · PostgreSQL · Supabase · Vercel
+<p><code>TypeScript</code> <code>Python</code> <code>Go</code> <code>Rust</code> <code>React</code> <code>React Native</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Docker</code></p>
 
 ---
 
-*Build. Learn. Improve.*
+<p><a href="https://lawrence-dizon.vercel.app/">View portfolio ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Lawrence1719?tab=repositories">All repositories ↗</a></p>
