@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="567" role="img">
+<defs>
+  <radialGradient id="wash"><stop stop-color="#156dff" stop-opacity=".11"/><stop offset="1" stop-color="#156dff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fade"><stop stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="dissolve"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+  <pattern id="points" x="18" y="6" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#529ffb" opacity=".26"/></pattern>
+  <linearGradient id="mark" x2=".8" y2="1"><stop stop-color="#edfaff"/><stop offset="1" stop-color="#81c9ff"/></linearGradient>
+  <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="364"><stop stop-color="#90deff"/><stop offset=".52" stop-color="#3997ff"/><stop offset="1" stop-color="#69d4ff"/></linearGradient>
+</defs>
+<style>
+.edge{stroke:#397fea} .core{stroke:#60baff} .dot{fill:#0d1117} .mark{stroke:url(#mark)}
+@media(prefers-color-scheme:light){.dot{fill:#fff} .mark{stroke:#145fc7} .core{stroke:#1478dc} .edge{stroke:#5786dc}}
+</style>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><svg width="100%" height="567" viewBox="0 0 100 567" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M78.125 27C78.125 61 54 50 54 84V177C54 211 78.125 200 78.125 234" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M78.125 160C78.125 195 93 184 93 219V314C93 349 78.125 338 78.125 373" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M78.125 298C78.125 338 54 324 54 364V471C54 511 78.125 497 78.125 537" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M54 101C54 125 49 137 22.5 137H4" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M54 408C54 476 49 509 22.5 509H4" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M54 150C54 202 32 183 32 234V267C32 321 54 301 54 391" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M78.125 -2V569" stroke-width="3.2" class="core"/>
+</svg>
+<circle cx="78.125%" cy="27" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="78.125%" cy="234" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="54%" cy="134" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="78.125%" cy="160" r="14" fill="#2183ff" fill-opacity=".17"/><circle cx="78.125%" cy="160" r="11" stroke="#52baff" opacity=".46"/><circle cx="78.125%" cy="160" r="6.5" class="dot core" stroke-width="2.6"/><circle cx="78.125%" cy="160" r="3" fill="#8cdeff"/>
+<circle cx="78.125%" cy="373" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="93%" cy="249" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="93%" cy="296" r="3.6" fill="#489bff"/><circle cx="78.125%" cy="298" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="78.125%" cy="537" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="54%" cy="476" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="78.125%" cy="91" r="3.6" fill="#489bff"/><circle cx="78.125%" cy="266" r="3.6" fill="#489bff"/><circle cx="78.125%" cy="443" r="3.6" fill="#489bff"/><circle cx="54%" cy="101" r="3.6" fill="#489bff"/><circle cx="4%" cy="137" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="54%" cy="408" r="3.6" fill="#489bff"/><circle cx="4%" cy="509" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="32%" cy="250" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="54%" cy="391" r="3.6" fill="#489bff"/></g>
+<style>
+.ref{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-weight:500;fill:#99ceff}
+.ref .prefix{fill:#709bc9}
+@media(prefers-color-scheme:light){.ref{fill:#0956ab}.ref .prefix{fill:#456891}}
+</style>
+<text class="ref" x="4%" y="164" font-size="13" text-anchor="start">dev</text>
+<text class="ref" x="4%" y="536" font-size="13" text-anchor="start"><tspan class="prefix">docs/</tspan>links</text>
+</svg>

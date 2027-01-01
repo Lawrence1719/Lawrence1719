@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="765" role="img">
+<defs>
+  <radialGradient id="wash"><stop stop-color="#156dff" stop-opacity=".11"/><stop offset="1" stop-color="#156dff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fade"><stop stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="dissolve"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+  <pattern id="points" x="18" y="6" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#529ffb" opacity=".26"/></pattern>
+  <linearGradient id="mark" x2=".8" y2="1"><stop stop-color="#edfaff"/><stop offset="1" stop-color="#81c9ff"/></linearGradient>
+  <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="364"><stop stop-color="#90deff"/><stop offset=".52" stop-color="#3997ff"/><stop offset="1" stop-color="#69d4ff"/></linearGradient>
+</defs>
+<style>
+.edge{stroke:#397fea} .core{stroke:#60baff} .dot{fill:#0d1117} .mark{stroke:url(#mark)}
+@media(prefers-color-scheme:light){.dot{fill:#fff} .mark{stroke:#145fc7} .core{stroke:#1478dc} .edge{stroke:#5786dc}}
+</style>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><svg width="100%" height="765" viewBox="0 0 100 765" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M58.3333 42C58.3333 86 21 72 21 116V243C21 287 58.3333 273 58.3333 317" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M58.3333 176C58.3333 220 86 206 86 250V412C86 456 58.3333 442 58.3333 486" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M58.3333 413C58.3333 457 21 443 21 487V630C21 674 58.3333 660 58.3333 704" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M58.3333 66Q58.3333 95 85 95" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M58.3333 379Q58.3333 408 85 408" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M58.3333 -2V767" stroke-width="2.4" class="core"/>
+</svg>
+<circle cx="58.3333%" cy="42" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="58.3333%" cy="317" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="21%" cy="178" r="3.1" class="dot edge" stroke-width="1.85"/>
+<circle cx="58.3333%" cy="176" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="58.3333%" cy="486" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="86%" cy="291" r="3.1" class="dot edge" stroke-width="1.85"/>
+<circle cx="86%" cy="394" r="3.1" fill="#489bff"/><circle cx="58.3333%" cy="413" r="10" fill="#2183ff" fill-opacity=".17"/><circle cx="58.3333%" cy="413" r="8.5" stroke="#52baff" opacity=".46"/><circle cx="58.3333%" cy="413" r="5.3" class="dot core" stroke-width="1.85"/><circle cx="58.3333%" cy="413" r="2.4" fill="#8cdeff"/>
+<circle cx="58.3333%" cy="704" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="21%" cy="574" r="3.1" class="dot edge" stroke-width="1.85"/>
+<circle cx="58.3333%" cy="237" r="3.1" fill="#489bff"/><circle cx="58.3333%" cy="528" r="3.1" fill="#489bff"/><circle cx="58.3333%" cy="646" r="3.1" fill="#489bff"/><circle cx="85%" cy="95" r="3.1" fill="#489bff"/><circle cx="85%" cy="408" r="3.1" fill="#489bff"/></g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="574" role="img">
+<defs>
+  <radialGradient id="wash"><stop stop-color="#156dff" stop-opacity=".11"/><stop offset="1" stop-color="#156dff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fade"><stop stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="dissolve"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+  <pattern id="points" x="18" y="6" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#529ffb" opacity=".26"/></pattern>
+  <linearGradient id="mark" x2=".8" y2="1"><stop stop-color="#edfaff"/><stop offset="1" stop-color="#81c9ff"/></linearGradient>
+  <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="364"><stop stop-color="#90deff"/><stop offset=".52" stop-color="#3997ff"/><stop offset="1" stop-color="#69d4ff"/></linearGradient>
+</defs>
+<style>
+.edge{stroke:#397fea} .core{stroke:#60baff} .dot{fill:#0d1117} .mark{stroke:url(#mark)}
+@media(prefers-color-scheme:light){.dot{fill:#fff} .mark{stroke:#145fc7} .core{stroke:#1478dc} .edge{stroke:#5786dc}}
+</style>
+<style>
+@keyframes travel{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+@keyframes pulse{0%,100%{opacity:0}5%,93%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.pulse{display:none}}
+</style><g fill="none" stroke-linecap="round" stroke-linejoin="round"><svg width="100%" height="574" viewBox="0 0 100 574" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M26.9231 52C26.9231 87 8 76 8 111V207C8 242 26.9231 231 26.9231 266" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 114C26.9231 158 49 144 49 188V365C49 409 26.9231 395 26.9231 439" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 322C26.9231 357 8 346 8 381V478C8 513 26.9231 502 26.9231 537" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 22C26.9231 64 31.9231 84 70.4415 84H96" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M49 257C49 299 54 319 78.61 319H96" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M49 228C49 272 72 252 72 287V319" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V576" stroke-width="3.2" class="core"/>
+</svg>
+<circle cx="26.9231%" cy="52" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="26.9231%" cy="266" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="8%" cy="153" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="26.9231%" cy="114" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="26.9231%" cy="439" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="49%" cy="205" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="49%" cy="347" r="3.6" fill="#489bff"/><circle cx="26.9231%" cy="322" r="14" fill="#2183ff" fill-opacity=".17"/><circle cx="26.9231%" cy="322" r="11" stroke="#52baff" opacity=".46"/><circle cx="26.9231%" cy="322" r="6.5" class="dot core" stroke-width="2.6"/><circle cx="26.9231%" cy="322" r="3" fill="#8cdeff"/>
+<circle cx="26.9231%" cy="537" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="8%" cy="451" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="26.9231%" cy="178" r="3.6" fill="#489bff"/><circle cx="26.9231%" cy="396" r="3.6" fill="#489bff"/><circle cx="26.9231%" cy="485" r="3.6" fill="#489bff"/><circle cx="26.9231%" cy="22" r="3.6" fill="#489bff"/><circle cx="96%" cy="84" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="49%" cy="257" r="3.6" fill="#489bff"/><circle cx="96%" cy="319" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="72%" cy="319" r="3.6" fill="#489bff"/><circle cx="72%" cy="287" r="5" class="dot edge" stroke-width="2.6"/>
+<svg width="100%" height="574" viewBox="0 0 100 574" preserveAspectRatio="none"><g class="pulse" style="animation:pulse 4s linear -1.25s infinite">
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V52C26.9231 87 8 76 8 111V207C8 242 26.9231 231 26.9231 266V322C26.9231 357 8 346 8 381V478C8 513 26.9231 502 26.9231 537V576" pathLength="1000" stroke-dasharray="76 924" stroke="#64afff" stroke-width="3" opacity="0.57" style="animation:travel 4s linear -0.946s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V52C26.9231 87 8 76 8 111V207C8 242 26.9231 231 26.9231 266V322C26.9231 357 8 346 8 381V478C8 513 26.9231 502 26.9231 537V576" pathLength="1000" stroke-dasharray="36 964" stroke="#98e4ff" stroke-width="3" opacity="0.9" style="animation:travel 4s linear -1.106s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V52C26.9231 87 8 76 8 111V207C8 242 26.9231 231 26.9231 266V322C26.9231 357 8 346 8 381V478C8 513 26.9231 502 26.9231 537V576" pathLength="1000" stroke-dasharray="1 999" stroke="#328bff" stroke-width="14" opacity="0.28" style="animation:travel 4s linear -1.246s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V52C26.9231 87 8 76 8 111V207C8 242 26.9231 231 26.9231 266V322C26.9231 357 8 346 8 381V478C8 513 26.9231 502 26.9231 537V576" pathLength="1000" stroke-dasharray="1 999" stroke="#8fe8ff" stroke-width="7.5" opacity="0.86" style="animation:travel 4s linear -1.246s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V52C26.9231 87 8 76 8 111V207C8 242 26.9231 231 26.9231 266V322C26.9231 357 8 346 8 381V478C8 513 26.9231 502 26.9231 537V576" pathLength="1000" stroke-dasharray="1 999" stroke="#fff" stroke-width="4" opacity="1" style="animation:travel 4s linear -1.246s infinite"/>
+</g><g class="pulse" style="animation:pulse 4s linear -3.25s infinite">
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V114C26.9231 158 49 144 49 188V365C49 409 26.9231 395 26.9231 439V576" pathLength="1000" stroke-dasharray="76 924" stroke="#64afff" stroke-width="3" opacity="0.57" style="animation:travel 4s linear -2.946s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V114C26.9231 158 49 144 49 188V365C49 409 26.9231 395 26.9231 439V576" pathLength="1000" stroke-dasharray="36 964" stroke="#98e4ff" stroke-width="3" opacity="0.9" style="animation:travel 4s linear -3.106s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V114C26.9231 158 49 144 49 188V365C49 409 26.9231 395 26.9231 439V576" pathLength="1000" stroke-dasharray="1 999" stroke="#328bff" stroke-width="14" opacity="0.28" style="animation:travel 4s linear -3.246s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V114C26.9231 158 49 144 49 188V365C49 409 26.9231 395 26.9231 439V576" pathLength="1000" stroke-dasharray="1 999" stroke="#8fe8ff" stroke-width="7.5" opacity="0.86" style="animation:travel 4s linear -3.246s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 -2V114C26.9231 158 49 144 49 188V365C49 409 26.9231 395 26.9231 439V576" pathLength="1000" stroke-dasharray="1 999" stroke="#fff" stroke-width="4" opacity="1" style="animation:travel 4s linear -3.246s infinite"/>
+</g><g class="pulse" style="animation:pulse 4s linear -1.14s infinite">
+<path vector-effect="non-scaling-stroke" d="M26.9231 22C26.9231 64 31.9231 84 70.4415 84H96" pathLength="1000" stroke-dasharray="76 924" stroke="#64afff" stroke-width="3" opacity="0.57" style="animation:travel 4s linear -0.836s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 22C26.9231 64 31.9231 84 70.4415 84H96" pathLength="1000" stroke-dasharray="36 964" stroke="#98e4ff" stroke-width="3" opacity="0.9" style="animation:travel 4s linear -0.996s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 22C26.9231 64 31.9231 84 70.4415 84H96" pathLength="1000" stroke-dasharray="1 999" stroke="#328bff" stroke-width="14" opacity="0.28" style="animation:travel 4s linear -1.136s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 22C26.9231 64 31.9231 84 70.4415 84H96" pathLength="1000" stroke-dasharray="1 999" stroke="#8fe8ff" stroke-width="7.5" opacity="0.86" style="animation:travel 4s linear -1.136s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M26.9231 22C26.9231 64 31.9231 84 70.4415 84H96" pathLength="1000" stroke-dasharray="1 999" stroke="#fff" stroke-width="4" opacity="1" style="animation:travel 4s linear -1.136s infinite"/>
+</g><g class="pulse" style="animation:pulse 4s linear -3.4s infinite">
+<path vector-effect="non-scaling-stroke" d="M49 257C49 299 54 319 78.61 319H96" pathLength="1000" stroke-dasharray="76 924" stroke="#64afff" stroke-width="3" opacity="0.57" style="animation:travel 4s linear -3.096s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M49 257C49 299 54 319 78.61 319H96" pathLength="1000" stroke-dasharray="36 964" stroke="#98e4ff" stroke-width="3" opacity="0.9" style="animation:travel 4s linear -3.256s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M49 257C49 299 54 319 78.61 319H96" pathLength="1000" stroke-dasharray="1 999" stroke="#328bff" stroke-width="14" opacity="0.28" style="animation:travel 4s linear -3.396s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M49 257C49 299 54 319 78.61 319H96" pathLength="1000" stroke-dasharray="1 999" stroke="#8fe8ff" stroke-width="7.5" opacity="0.86" style="animation:travel 4s linear -3.396s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M49 257C49 299 54 319 78.61 319H96" pathLength="1000" stroke-dasharray="1 999" stroke="#fff" stroke-width="4" opacity="1" style="animation:travel 4s linear -3.396s infinite"/>
+</g></svg>
+</g>
+<style>
+.ref{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-weight:500;fill:#99ceff}
+.ref .prefix{fill:#709bc9}
+@media(prefers-color-scheme:light){.ref{fill:#0956ab}.ref .prefix{fill:#456891}}
+</style>
+<text class="ref" x="96%" y="68" font-size="12" text-anchor="end">profile</text>
+<text class="ref" x="96%" y="346" font-size="12" text-anchor="end">tools</text>
+</svg>

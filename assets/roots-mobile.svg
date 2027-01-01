@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="368" viewBox="0 0 500 184" role="img">
+<defs>
+  <radialGradient id="wash"><stop stop-color="#156dff" stop-opacity=".11"/><stop offset="1" stop-color="#156dff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fade"><stop stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="dissolve"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+  <pattern id="points" x="18" y="6" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#529ffb" opacity=".26"/></pattern>
+  <linearGradient id="mark" x2=".8" y2="1"><stop stop-color="#edfaff"/><stop offset="1" stop-color="#81c9ff"/></linearGradient>
+  <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="364"><stop stop-color="#90deff"/><stop offset=".52" stop-color="#3997ff"/><stop offset="1" stop-color="#69d4ff"/></linearGradient>
+</defs>
+<style>
+.edge{stroke:#397fea} .core{stroke:#60baff} .dot{fill:#0d1117} .mark{stroke:url(#mark)}
+@media(prefers-color-scheme:light){.dot{fill:#fff} .mark{stroke:#145fc7} .core{stroke:#1478dc} .edge{stroke:#5786dc}}
+</style>
+<style>
+@keyframes travel{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+@keyframes pulse{0%,100%{opacity:0}5%,93%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.pulse{display:none}}
+</style><rect width="100%" height="100%" fill="url(#wash)"/><rect width="100%" height="100%" fill="url(#points)" mask="url(#dissolve)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(250 0) scale(-1 1)"><path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" stroke-width="3.2" class="core"/>
+<circle cx="120" cy="73" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="45" cy="73" r="3.6" fill="#489bff"/><path d="M120 73C90 73 85 118 45 118H0" stroke-width="2.6" class="edge"/>
+<circle cx="45" cy="118" r="5" class="dot edge" stroke-width="2.6"/>
+</g><g transform="translate(250 0) scale(1 1)"><path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" stroke-width="3.2" class="core"/>
+<circle cx="120" cy="73" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="45" cy="73" r="3.6" fill="#489bff"/></g><path d="M242 164L250 172L258 164" stroke-width="3.2" class="core"/>
+<circle cx="250" cy="118" r="14" fill="#2183ff" fill-opacity=".17"/><circle cx="250" cy="118" r="11" stroke="#52baff" opacity=".46"/><circle cx="250" cy="118" r="6.5" class="dot core" stroke-width="2.6"/><circle cx="250" cy="118" r="3" fill="#8cdeff"/>
+<g transform="translate(250 0) scale(-1 1)"><g class="pulse" style="animation:pulse 4s linear -1.25s infinite">
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="76 924" stroke="#64afff" stroke-width="3" opacity="0.57" style="animation:travel 4s linear -0.946s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="36 964" stroke="#98e4ff" stroke-width="3" opacity="0.9" style="animation:travel 4s linear -1.106s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="1 999" stroke="#328bff" stroke-width="14" opacity="0.28" style="animation:travel 4s linear -1.246s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="1 999" stroke="#8fe8ff" stroke-width="7.5" opacity="0.86" style="animation:travel 4s linear -1.246s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="1 999" stroke="#fff" stroke-width="4" opacity="1" style="animation:travel 4s linear -1.246s infinite"/>
+</g><g class="pulse" style="animation:pulse 4s linear -3.25s infinite">
+<path d="M215 -1V23Q215 73 165 73H120C90 73 85 118 45 118H0V170" pathLength="1000" stroke-dasharray="76 924" stroke="#64afff" stroke-width="3" opacity="0.57" style="animation:travel 4s linear -2.946s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120C90 73 85 118 45 118H0V170" pathLength="1000" stroke-dasharray="36 964" stroke="#98e4ff" stroke-width="3" opacity="0.9" style="animation:travel 4s linear -3.106s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120C90 73 85 118 45 118H0V170" pathLength="1000" stroke-dasharray="1 999" stroke="#328bff" stroke-width="14" opacity="0.28" style="animation:travel 4s linear -3.246s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120C90 73 85 118 45 118H0V170" pathLength="1000" stroke-dasharray="1 999" stroke="#8fe8ff" stroke-width="7.5" opacity="0.86" style="animation:travel 4s linear -3.246s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120C90 73 85 118 45 118H0V170" pathLength="1000" stroke-dasharray="1 999" stroke="#fff" stroke-width="4" opacity="1" style="animation:travel 4s linear -3.246s infinite"/>
+</g></g><g transform="translate(250 0) scale(1 1)"><g class="pulse" style="animation:pulse 4s linear -1.25s infinite">
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="76 924" stroke="#64afff" stroke-width="3" opacity="0.57" style="animation:travel 4s linear -0.946s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="36 964" stroke="#98e4ff" stroke-width="3" opacity="0.9" style="animation:travel 4s linear -1.106s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="1 999" stroke="#328bff" stroke-width="14" opacity="0.28" style="animation:travel 4s linear -1.246s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="1 999" stroke="#8fe8ff" stroke-width="7.5" opacity="0.86" style="animation:travel 4s linear -1.246s infinite"/>
+<path d="M215 -1V23Q215 73 165 73H120H45Q0 73 0 118V170" pathLength="1000" stroke-dasharray="1 999" stroke="#fff" stroke-width="4" opacity="1" style="animation:travel 4s linear -1.246s infinite"/>
+</g></g></g>
+<style>
+.ref{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-weight:500;fill:#99ceff}
+.ref .prefix{fill:#709bc9}
+@media(prefers-color-scheme:light){.ref{fill:#0956ab}.ref .prefix{fill:#456891}}
+</style>
+<text class="ref" x="250" y="49" font-size="19" text-anchor="middle">projects</text>
+</svg>

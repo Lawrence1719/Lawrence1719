@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="368" viewBox="0 0 900 184" role="img">
+<defs>
+  <radialGradient id="wash"><stop stop-color="#156dff" stop-opacity=".11"/><stop offset="1" stop-color="#156dff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fade"><stop stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="dissolve"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+  <pattern id="points" x="18" y="6" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#529ffb" opacity=".26"/></pattern>
+  <linearGradient id="mark" x2=".8" y2="1"><stop stop-color="#edfaff"/><stop offset="1" stop-color="#81c9ff"/></linearGradient>
+  <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="364"><stop stop-color="#90deff"/><stop offset=".52" stop-color="#3997ff"/><stop offset="1" stop-color="#69d4ff"/></linearGradient>
+</defs>
+<style>
+.edge{stroke:#397fea} .core{stroke:#60baff} .dot{fill:#0d1117} .mark{stroke:url(#mark)}
+@media(prefers-color-scheme:light){.dot{fill:#fff} .mark{stroke:#145fc7} .core{stroke:#1478dc} .edge{stroke:#5786dc}}
+</style>
+<rect width="100%" height="100%" fill="url(#wash)"/><rect width="100%" height="100%" fill="url(#points)" mask="url(#dissolve)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(450 0) scale(-1 1)"><path d="M387 -2V28Q387 69 346 69H313H287Q242 69 242 114V178" stroke-width="3.2" class="core"/>
+<path d="M313 69C275 69 294 132 242 132" stroke-width="2.6" class="edge"/>
+<circle cx="387" cy="26" r="3.6" fill="#489bff"/><circle cx="313" cy="69" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="242" cy="132" r="14" fill="#2183ff" fill-opacity=".17"/><circle cx="242" cy="132" r="11" stroke="#52baff" opacity=".46"/><circle cx="242" cy="132" r="6.5" class="dot core" stroke-width="2.6"/><circle cx="242" cy="132" r="3" fill="#8cdeff"/>
+<path d="M235 173L242 180L249 173" stroke-width="3.2" class="core"/>
+</g><g transform="translate(450 0) scale(1 1)"><path d="M387 22C387 58 356 52 333 52C294 52 321 99 290 99" stroke-width="2.6" class="edge"/>
+<path d="M387 -2V22V50Q387 99 341 99H290Q242 99 242 139V178" stroke-width="3.2" class="core"/>
+<circle cx="387" cy="22" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="333" cy="52" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="290" cy="99" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="242" cy="140" r="14" fill="#2183ff" fill-opacity=".17"/><circle cx="242" cy="140" r="11" stroke="#52baff" opacity=".46"/><circle cx="242" cy="140" r="6.5" class="dot core" stroke-width="2.6"/><circle cx="242" cy="140" r="3" fill="#8cdeff"/>
+<path d="M235 173L242 180L249 173" stroke-width="3.2" class="core"/>
+</g></g>
+</svg>

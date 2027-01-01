@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 500 220" role="img">
+<defs>
+  <radialGradient id="wash"><stop stop-color="#156dff" stop-opacity=".11"/><stop offset="1" stop-color="#156dff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fade"><stop stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="dissolve"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+  <pattern id="points" x="18" y="6" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#529ffb" opacity=".26"/></pattern>
+  <linearGradient id="mark" x2=".8" y2="1"><stop stop-color="#edfaff"/><stop offset="1" stop-color="#81c9ff"/></linearGradient>
+  <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="364"><stop stop-color="#90deff"/><stop offset=".52" stop-color="#3997ff"/><stop offset="1" stop-color="#69d4ff"/></linearGradient>
+</defs>
+<style>
+.edge{stroke:#397fea} .core{stroke:#60baff} .dot{fill:#0d1117} .mark{stroke:url(#mark)}
+@media(prefers-color-scheme:light){.dot{fill:#fff} .mark{stroke:#145fc7} .core{stroke:#1478dc} .edge{stroke:#5786dc}}
+</style>
+<rect width="100%" height="100%" fill="url(#wash)"/><rect width="100%" height="100%" fill="url(#points)" mask="url(#dissolve)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="mark" transform="translate(250 51) scale(.88) translate(-453 -120)" stroke-width="13" d="M408 84L390 156H439L457 84H485C537 84 519 156 475 156H465"/><g transform="translate(250 0) scale(-1 1)"><path d="M68 151C103 151 84 94 119 94S132 151 162 151" stroke-width="2.6" class="edge"/>
+<path d="M0 110C0 136 15 151 48 151H68H162H168Q215 151 215 202V221" stroke-width="3.2" class="core"/>
+<circle cx="68" cy="151" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="119" cy="94" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="162" cy="151" r="5" class="dot core" stroke-width="2.6"/>
+</g><g transform="translate(250 0) scale(1 1)"><path d="M68 151C116 151 96 109 144 109H168Q215 109 215 156V202" stroke-width="2.6" class="edge"/>
+<path d="M0 110C0 136 15 151 48 151H68H164Q215 151 215 202V221" stroke-width="3.2" class="core"/>
+<circle cx="68" cy="151" r="5" class="dot core" stroke-width="2.6"/>
+<circle cx="144" cy="109" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="164" cy="151" r="3.6" fill="#489bff"/></g><circle cx="250" cy="110" r="14" fill="#2183ff" fill-opacity=".17"/><circle cx="250" cy="110" r="11" stroke="#52baff" opacity=".46"/><circle cx="250" cy="110" r="6.5" class="dot core" stroke-width="2.6"/><circle cx="250" cy="110" r="3" fill="#8cdeff"/>
+</g>
+<style>
+.ref{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-weight:500;fill:#99ceff}
+.ref .prefix{fill:#709bc9}
+@media(prefers-color-scheme:light){.ref{fill:#0956ab}.ref .prefix{fill:#456891}}
+</style>
+<g transform="translate(250 187) scale(1.429)">
+<g class="edge" stroke-width="1.55" stroke-linecap="round" fill="none">
+<path d="M-24 -9V-2M-24 -3Q-16 -3 -16 -9"/><circle cx="-24" cy="-11" r="1.8"/><circle cx="-16" cy="-11" r="1.8"/><circle cx="-24" cy="0" r="1.8"/>
+</g><text class="ref" x="-8" y="0" font-size="14" text-anchor="start">main</text>
+</g>
+<style>@media(min-width:559px){.compact{display:none}}</style><g class="compact"><text class="ref" x="131" y="71" font-size="19" text-anchor="middle">profile</text>
+<text class="ref" x="398" y="86" font-size="19" text-anchor="middle">dev</text>
+</g></svg>

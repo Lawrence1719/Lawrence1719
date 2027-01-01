@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="765" role="img">
+<defs>
+  <radialGradient id="wash"><stop stop-color="#156dff" stop-opacity=".11"/><stop offset="1" stop-color="#156dff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fade"><stop stop-color="#fff"/><stop offset=".68" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="dissolve"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+  <pattern id="points" x="18" y="6" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#529ffb" opacity=".26"/></pattern>
+  <linearGradient id="mark" x2=".8" y2="1"><stop stop-color="#edfaff"/><stop offset="1" stop-color="#81c9ff"/></linearGradient>
+  <linearGradient id="main" gradientUnits="userSpaceOnUse" x1="0" y1="80" x2="0" y2="364"><stop stop-color="#90deff"/><stop offset=".52" stop-color="#3997ff"/><stop offset="1" stop-color="#69d4ff"/></linearGradient>
+</defs>
+<style>
+.edge{stroke:#397fea} .core{stroke:#60baff} .dot{fill:#0d1117} .mark{stroke:url(#mark)}
+@media(prefers-color-scheme:light){.dot{fill:#fff} .mark{stroke:#145fc7} .core{stroke:#1478dc} .edge{stroke:#5786dc}}
+</style>
+<style>
+@keyframes travel{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+@keyframes pulse{0%,100%{opacity:0}5%,93%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.pulse{display:none}}
+</style><g fill="none" stroke-linecap="round" stroke-linejoin="round"><svg width="100%" height="765" viewBox="0 0 100 765" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M41.6667 50C41.6667 88 14 76 14 114V219C14 257 41.6667 245 41.6667 283" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 207C41.6667 251 79 237 79 281V492C79 536 41.6667 522 41.6667 566" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 421C41.6667 465 14 451 14 495V660C14 704 41.6667 690 41.6667 734" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 143Q41.6667 172 15 172" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 498Q41.6667 527 15 527" stroke-width="1.9" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V767" stroke-width="2.4" class="core"/>
+</svg>
+<circle cx="41.6667%" cy="50" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="41.6667%" cy="283" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="14%" cy="191" r="3.1" class="dot edge" stroke-width="1.85"/>
+<circle cx="41.6667%" cy="207" r="10" fill="#2183ff" fill-opacity=".17"/><circle cx="41.6667%" cy="207" r="8.5" stroke="#52baff" opacity=".46"/><circle cx="41.6667%" cy="207" r="5.3" class="dot core" stroke-width="1.85"/><circle cx="41.6667%" cy="207" r="2.4" fill="#8cdeff"/>
+<circle cx="41.6667%" cy="566" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="79%" cy="347" r="3.1" class="dot edge" stroke-width="1.85"/>
+<circle cx="79%" cy="474" r="3.1" fill="#489bff"/><circle cx="41.6667%" cy="421" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="41.6667%" cy="734" r="3.1" class="dot core" stroke-width="1.85"/>
+<circle cx="14%" cy="658" r="3.1" class="dot edge" stroke-width="1.85"/>
+<circle cx="41.6667%" cy="123" r="3.1" fill="#489bff"/><circle cx="41.6667%" cy="360" r="3.1" fill="#489bff"/><circle cx="41.6667%" cy="597" r="3.1" fill="#489bff"/><circle cx="15%" cy="172" r="3.1" fill="#489bff"/><circle cx="15%" cy="527" r="3.1" fill="#489bff"/><svg width="100%" height="765" viewBox="0 0 100 765" preserveAspectRatio="none"><g class="pulse" style="animation:pulse 4s linear -0.55s infinite">
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V50C41.6667 88 14 76 14 114V219C14 257 41.6667 245 41.6667 283V421C41.6667 465 14 451 14 495V660C14 704 41.6667 690 41.6667 734V767" pathLength="1000" stroke-dasharray="76 924" stroke="#64afff" stroke-width="2.1" opacity="0.57" style="animation:travel 4s linear -0.246s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V50C41.6667 88 14 76 14 114V219C14 257 41.6667 245 41.6667 283V421C41.6667 465 14 451 14 495V660C14 704 41.6667 690 41.6667 734V767" pathLength="1000" stroke-dasharray="36 964" stroke="#98e4ff" stroke-width="2.1" opacity="0.9" style="animation:travel 4s linear -0.406s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V50C41.6667 88 14 76 14 114V219C14 257 41.6667 245 41.6667 283V421C41.6667 465 14 451 14 495V660C14 704 41.6667 690 41.6667 734V767" pathLength="1000" stroke-dasharray="1 999" stroke="#328bff" stroke-width="9" opacity="0.28" style="animation:travel 4s linear -0.546s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V50C41.6667 88 14 76 14 114V219C14 257 41.6667 245 41.6667 283V421C41.6667 465 14 451 14 495V660C14 704 41.6667 690 41.6667 734V767" pathLength="1000" stroke-dasharray="1 999" stroke="#8fe8ff" stroke-width="5.5" opacity="0.86" style="animation:travel 4s linear -0.546s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V50C41.6667 88 14 76 14 114V219C14 257 41.6667 245 41.6667 283V421C41.6667 465 14 451 14 495V660C14 704 41.6667 690 41.6667 734V767" pathLength="1000" stroke-dasharray="1 999" stroke="#fff" stroke-width="3" opacity="1" style="animation:travel 4s linear -0.546s infinite"/>
+</g><g class="pulse" style="animation:pulse 4s linear -2.55s infinite">
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V207C41.6667 251 79 237 79 281V492C79 536 41.6667 522 41.6667 566V767" pathLength="1000" stroke-dasharray="76 924" stroke="#64afff" stroke-width="2.1" opacity="0.57" style="animation:travel 4s linear -2.246s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V207C41.6667 251 79 237 79 281V492C79 536 41.6667 522 41.6667 566V767" pathLength="1000" stroke-dasharray="36 964" stroke="#98e4ff" stroke-width="2.1" opacity="0.9" style="animation:travel 4s linear -2.406s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V207C41.6667 251 79 237 79 281V492C79 536 41.6667 522 41.6667 566V767" pathLength="1000" stroke-dasharray="1 999" stroke="#328bff" stroke-width="9" opacity="0.28" style="animation:travel 4s linear -2.546s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V207C41.6667 251 79 237 79 281V492C79 536 41.6667 522 41.6667 566V767" pathLength="1000" stroke-dasharray="1 999" stroke="#8fe8ff" stroke-width="5.5" opacity="0.86" style="animation:travel 4s linear -2.546s infinite"/>
+<path vector-effect="non-scaling-stroke" d="M41.6667 -2V207C41.6667 251 79 237 79 281V492C79 536 41.6667 522 41.6667 566V767" pathLength="1000" stroke-dasharray="1 999" stroke="#fff" stroke-width="3" opacity="1" style="animation:travel 4s linear -2.546s infinite"/>
+</g></svg>
+</g>
+</svg>
