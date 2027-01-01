@@ -15,7 +15,7 @@
 <path vector-effect="non-scaling-stroke" d="M73.0769 162C73.0769 197 92 186 92 221V318C92 353 73.0769 342 73.0769 377" stroke-width="2.6" class="edge"/>
 <path vector-effect="non-scaling-stroke" d="M73.0769 301C73.0769 341 51 328 51 368V477C51 517 73.0769 504 73.0769 544" stroke-width="2.6" class="edge"/>
 <path vector-effect="non-scaling-stroke" d="M51 101C51 125 46 137 21.39 137H4" stroke-width="2.6" class="edge"/>
-<path vector-effect="non-scaling-stroke" d="M51 408C51 476 46 509 21.39 509H4" stroke-width="2.6" class="edge"/>
+<path vector-effect="non-scaling-stroke" d="M51 408C51 468 46 498 21.39 498H4" stroke-width="2.6" class="edge"/>
 <path vector-effect="non-scaling-stroke" d="M51 150C51 202 32 183 32 234V267C32 321 51 301 51 391" stroke-width="2.6" class="edge"/>
 <path vector-effect="non-scaling-stroke" d="M73.0769 -2V576" stroke-width="3.2" class="core"/>
 </svg>
@@ -29,7 +29,7 @@
 <circle cx="73.0769%" cy="544" r="5" class="dot core" stroke-width="2.6"/>
 <circle cx="51%" cy="482" r="5" class="dot edge" stroke-width="2.6"/>
 <circle cx="73.0769%" cy="92" r="3.6" fill="#489bff"/><circle cx="73.0769%" cy="270" r="3.6" fill="#489bff"/><circle cx="73.0769%" cy="448" r="3.6" fill="#489bff"/><circle cx="51%" cy="101" r="3.6" fill="#489bff"/><circle cx="4%" cy="137" r="5" class="dot edge" stroke-width="2.6"/>
-<circle cx="51%" cy="408" r="3.6" fill="#489bff"/><circle cx="4%" cy="509" r="5" class="dot edge" stroke-width="2.6"/>
+<circle cx="51%" cy="408" r="3.6" fill="#489bff"/><circle cx="4%" cy="498" r="5" class="dot edge" stroke-width="2.6"/>
 <circle cx="32%" cy="250" r="5" class="dot edge" stroke-width="2.6"/>
 <circle cx="51%" cy="391" r="3.6" fill="#489bff"/></g>
 <style>
@@ -38,5 +38,5 @@
 @media(prefers-color-scheme:light){.ref{fill:#0956ab}.ref .prefix{fill:#456891}}
 </style>
 <text class="ref" x="4%" y="164" font-size="12" text-anchor="start">dev</text>
-<text class="ref" x="4%" y="536" font-size="12" text-anchor="start">links</text>
+<text class="ref" x="4%" y="525" font-size="12" text-anchor="start">links</text>
 </svg>

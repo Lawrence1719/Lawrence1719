@@ -35,11 +35,9 @@
 <p><strong>Software Developer</strong></p>
 <p>I build software, explore new technologies, and find simpler ways to solve everyday problems.</p>
 <br><br>
-<h3>Languages &amp; tools</h3>
-<p><code>TypeScript</code> <code>Python</code> <code>Go</code> <code>Rust</code></p>
-<p><code>React</code> <code>React Native</code> <code>Node.js</code></p>
-<p><code>PostgreSQL</code> <code>Docker</code></p>
-<br><br>
+<h3>What I build</h3>
+<p>Applications, developer tools, and systems that simplify everyday work.</p>
+<br><br><br><br>
 <p><a href="https://lawrence-dizon.vercel.app/">View&nbsp;portfolio&nbsp;↗</a> &nbsp; <a href="https://github.com/Lawrence1719?tab=repositories">All&nbsp;repositories&nbsp;↗</a></p>
 </div>
 <div><picture>
