@@ -4,7 +4,7 @@
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/after-hours-still.svg"><img src="./assets/after-hours.svg" width="100%" alt="After Hours — a lakeside coding cabin under a twilight sky" /></picture>
 
-<p>I build apps and developer tools, with a soft spot for software that works offline or runs on your own server.</p>
+<p>I build software, explore new technologies, and find simpler ways to solve everyday problems.</p>
 
 <h3>Languages &amp; tools</h3>
 
